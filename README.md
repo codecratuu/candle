@@ -4,6 +4,8 @@
 
 Five candles on a brass stand are lit one by one, burn together, and are blown out.
 
+[Watch the reel on Instagram](https://www.instagram.com/reel/DhcMCJdCJ6h/)
+
 ## Run it
 
 1. Install [Python](https://www.python.org/downloads/).
